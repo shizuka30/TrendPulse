@@ -1,0 +1,6 @@
+{
+  "name": "TrendPulse",
+  "description": "Discover What The Internet Will Care About Next. A social intelligence and trend forecasting platform that continuously monitors social discussions to predict emerging trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
